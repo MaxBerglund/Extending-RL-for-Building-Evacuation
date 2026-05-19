@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 30c6ab0e780a99b4f8c83cb5a8c1daa5
+timeCreated: 1773136412
+licenseType: Free
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences:
+  - HumanPrefab: {fileID: 1474547572826552, guid: 604386660d5bc2245a6f8c5daf42987c,
+      type: 2}
+  - agentPrefab: {fileID: 1474547572826552, guid: 604386660d5bc2245a6f8c5daf42987c,
+      type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

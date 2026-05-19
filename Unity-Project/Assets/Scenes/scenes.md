@@ -1,0 +1,1 @@
+Scenes of the KEX-Unity-Project are stored in this directory.
